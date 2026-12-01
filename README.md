@@ -38,6 +38,7 @@ This laboratory suite targets mastery over foundational software engineering pri
 * **Scope Resolution & Disambiguation:** Resolving namespace and attribute collisions using the implicit `this` pointer.
 * **Polymorphic & Hierarchical Architecture:** Code reuse and extensible taxonomies via Single, Multilevel, and Hierarchical inheritance models.
 * **Generic Programming & Templates:** Type-independent function and class templates enabling code reusability and compile-time polymorphism.
+* **Persistent File I/O Streams:** Durable secondary-storage record management using `<fstream>` (`ifstream`, `ofstream`, and append-mode `ios::app`).
 
 ---
 
@@ -57,6 +58,8 @@ This laboratory suite targets mastery over foundational software engineering pri
 | **10** | **Function Templates** | **Generic Maximum Comparison:** Function template `myMax` evaluating maximum values across heterogeneous types (integers, floating-point numbers). | [`practical 10.cpp`](./practical%2010/practical%2010.cpp) | [📸 Output](./practical%2010/practical%2010.png) |
 | **11** | **Function Templates** | **Generic Swap Utility:** In-place value exchange across data types using call-by-reference function template `mySwap`. | [`practical 11.cpp`](./practical%2011/practical%2011.cpp) | [📸 Output](./practical%2011/practical%2011.png) |
 | **12** | **Class Templates** | **Generic Data Container:** Type-parameterized class template `Data` encapsulating and presenting arbitrary values (`int`, `double`, `string`). | [`practical 12.cpp`](./practical%2012/practical%2012.cpp) | [📸 Output](./practical%2012/practical%2012.png) |
+| **13** | **File Handling (`fstream`)** | **Persistent Student Record Module:** Appending and retrieving permanent student academic records across sessions via `ofstream` (`ios::app`) and `ifstream`. | [`practical 13.cpp`](./practical%2013/practical%2013.cpp) | [📸 Output](./practical%2013/practical%2013.png) |
+| **14** | **File Handling (`fstream`)** | **Persistent HR Employee Directory:** Menu-driven employee archival and tabular retrieval system storing pipe-delimited records in persistent storage. | [`practical 14.cpp`](./practical%2014/practical%2014.cpp) | [📸 Output](./practical%2014/practical%2014.png) |
 
 ---
 
@@ -148,9 +151,19 @@ object-oriented-programming-cpp/
 ├── practical 11/
 │   ├── practical 11.cpp         # Function Template (mySwap)
 │   └── practical 11.png         # Terminal execution screenshot
-└── practical 12/
-    ├── practical 12.cpp         # Class Template (Data)
-    └── practical 12.png         # Terminal execution screenshot
+├── practical 12/
+│   ├── practical 12.cpp         # Class Template (Data)
+│   └── practical 12.png         # Terminal execution screenshot
+├── practical 13/
+│   ├── practical 13.cpp         # File Handling: Persistent Student Records
+│   ├── practical 13.png         # Terminal execution screenshot
+│   ├── student.txt              # Persisted student records file
+│   └── input.txt                # Sample input data
+└── practical 14/
+    ├── practical 14.cpp         # File Handling: Persistent Employee Directory
+    ├── practical 14.png         # Terminal execution screenshot
+    ├── employee_details.txt     # Persisted employee records file
+    └── input.txt                # Sample input data
 ```
 
 ---
