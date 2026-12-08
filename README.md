@@ -38,7 +38,7 @@ This laboratory suite targets mastery over foundational software engineering pri
 * **Scope Resolution & Disambiguation:** Resolving namespace and attribute collisions using the implicit `this` pointer.
 * **Polymorphic & Hierarchical Architecture:** Code reuse and extensible taxonomies via Single, Multilevel, and Hierarchical inheritance models.
 * **Generic Programming & Templates:** Type-independent function and class templates enabling code reusability and compile-time polymorphism.
-* **Persistent File I/O Streams:** Durable secondary-storage record management using `<fstream>` (`ifstream`, `ofstream`, and append-mode `ios::app`).
+* **Persistent File I/O Streams:** Durable secondary-storage record management using `<fstream>` (`ifstream`, `ofstream`, `fstream`, and file open modes `ios::in`, `ios::out`, `ios::app`).
 
 ---
 
@@ -60,6 +60,7 @@ This laboratory suite targets mastery over foundational software engineering pri
 | **12** | **Class Templates** | **Generic Data Container:** Type-parameterized class template `Data` encapsulating and presenting arbitrary values (`int`, `double`, `string`). | [`practical 12.cpp`](./practical%2012/practical%2012.cpp) | [📸 Output](./practical%2012/practical%2012.png) |
 | **13** | **File Handling (`fstream`)** | **Persistent Student Record Module:** Appending and retrieving permanent student academic records across sessions via `ofstream` (`ios::app`) and `ifstream`. | [`practical 13.cpp`](./practical%2013/practical%2013.cpp) | [📸 Output](./practical%2013/practical%2013.png) |
 | **14** | **File Handling (`fstream`)** | **Persistent HR Employee Directory:** Menu-driven employee archival and tabular retrieval system storing pipe-delimited records in persistent storage. | [`practical 14.cpp`](./practical%2014/practical%2014.cpp) | [📸 Output](./practical%2014/practical%2014.png) |
+| **15** | **File Open Modes (`fstream`)** | **Digital Document Management System:** Creating, updating, and reading text documents by dynamically selecting `ios::out`, `ios::app`, and `ios::in` modes. | [`practical 15.cpp`](./practical%2015/practical%2015.cpp) | [📸 Output](./practical%2015/practical%2015.png) |
 
 ---
 
@@ -159,11 +160,16 @@ object-oriented-programming-cpp/
 │   ├── practical 13.png         # Terminal execution screenshot
 │   ├── student.txt              # Persisted student records file
 │   └── input.txt                # Sample input data
-└── practical 14/
-    ├── practical 14.cpp         # File Handling: Persistent Employee Directory
-    ├── practical 14.png         # Terminal execution screenshot
-    ├── employee_details.txt     # Persisted employee records file
-    └── input.txt                # Sample input data
+├── practical 14/
+│   ├── practical 14.cpp         # File Handling: Persistent Employee Directory
+│   ├── practical 14.png         # Terminal execution screenshot
+│   ├── employee_details.txt     # Persisted employee records file
+│   └── input.txt                # Sample input data
+└── practical 15/
+    ├── practical 15.cpp         # File Modes: Digital Document Management System
+    ├── practical 15.png         # Multi-run terminal execution screenshot
+    ├── document.txt             # Created & updated document file
+    └── input.txt                # Multi-run test procedure inputs
 ```
 
 ---
